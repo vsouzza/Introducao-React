@@ -30,12 +30,12 @@ function Card({id, imgProduto, nome, descricao, valor, qtdAvals, nota} :CardProp
         </p>
         <p className="card_rodape">
           <data value={valor}>R${valor} / kg</data>
-          <span className="card_av">
+          {/* <span className="card_av">
             <img src={user} alt="icone de usuarios" />
             <data value={qtdAvals}>{qtdAvals}</data>
             <img src={star} alt="icone de estrela" />
             <data value={nota}>{nota}</data>
-          </span>
+          </span> */}
         </p>
       </article>
     ) 
