@@ -28,7 +28,7 @@ const produtoService = {
         return resposta.data;
     },
     async excluir(id:number){
-        await api.delete('produtos/${id}')
+        await api.delete(`produtos/${id}`)
     }
 }
 
