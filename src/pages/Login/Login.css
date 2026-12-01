@@ -15,6 +15,11 @@
     width: 200px;
 }
 
+form{
+    display: flex;
+    flex-direction: column;
+}
+
 .box_h2{
     margin-top: 50px;
     margin-bottom: 50px;
@@ -88,6 +93,7 @@
     background-color: #333;
     color: #f4f4f4;
     transition: 1s ease;
+    margin: 0 auto;
 }
 
 .button_adm:hover{
